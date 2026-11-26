@@ -3,8 +3,8 @@ class Mcptoon < Formula
 
   desc "MCP client and token-efficient tool manifest layer for AI agents"
   homepage "https://github.com/activeing123/mcptoon"
-  url "https://github.com/activeing123/mcptoon/archive/refs/tags/v0.8.40.tar.gz"
-  sha256 "4723092e671ae719999ce41279d287d9c8e8acc75330e5d303e83ef76753ca17"
+  url "https://github.com/activeing123/mcptoon/archive/refs/tags/v0.8.41.tar.gz"
+  sha256 "f8599cf4142ad4ebf62152e0ad7b710beb46c8f2cb4f27fa12da720d215117bc"
   license "Apache-2.0"
 
   depends_on "python@3.13"
